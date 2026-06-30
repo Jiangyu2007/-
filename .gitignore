@@ -1,0 +1,22 @@
+# Build artifacts
+*.obj
+*.o
+*.exe
+*.out
+*.pdb
+*.ilk
+*.idb
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# IDE/editor folders
+.vs/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
